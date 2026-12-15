@@ -13,11 +13,11 @@ TODO: READ the README for more specific details
 user_word = ""
 def swearword_fixer(user_word):
       if len(user_word.replace(" ", "")) == 4:
-            user_word = user_word.replace("a", "@")
-            user_word = user_word.replace("e", "#")
-            user_word = user_word.replace("i", "!")
-            user_word = user_word.replace("o", "*")
-            user_word = user_word.replace("u", "^")
+            user_word = user_word.replace("a", "@").replace("A", "@")
+            user_word = user_word.replace("e", "#").replace("E", "#")
+            user_word = user_word.replace("i", "!").replace("I", "!")
+            user_word = user_word.replace("o", "*").replace("O", "*")
+            user_word = user_word.replace("u", "^").replace("U", "^")
             user_word = user_word.strip() 
             return user_word
       else:
