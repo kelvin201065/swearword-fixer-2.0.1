@@ -12,10 +12,7 @@ TODO: READ the README for more specific details
 # Define function
 user_word = ""
 def swearword_fixer(user_word):
-    if (user_word.replace(" ", "") != 4):
-        return user_word 
-    else:
-        if len(user_word.replace(" ", "")) == 4:
+      if len(user_word.replace(" ", "")) == 4:
             user_word = user_word.replace("a", "@")
             user_word = user_word.replace("e", "#")
             user_word = user_word.replace("i", "!")
@@ -23,10 +20,13 @@ def swearword_fixer(user_word):
             user_word = user_word.replace("u", "^")
             user_word = user_word.strip() 
             return user_word
+      else:
+        if (user_word.replace(" ", "")) != 4:
+            return user_word
 
 
 if __name__ == "__main__":
-    print(swearword_fixer("idea"))
+    print(swearword_fixer("word"))
     """
     Sample tests:
     fixed = swearword_fixer("idea")
