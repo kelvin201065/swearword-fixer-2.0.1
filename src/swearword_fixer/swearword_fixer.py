@@ -10,6 +10,7 @@ TODO: READ the README for more specific details
 
 
 # Define function
+user_word = ""
 def swear_word_fixer(user_word):
     
     if (user_word.replace(" ", "") != 4):
