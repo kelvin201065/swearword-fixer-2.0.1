@@ -11,8 +11,7 @@ TODO: READ the README for more specific details
 
 # Define function
 user_word = ""
-def swear_word_fixer(user_word):
-    
+def swearword_fixer(user_word):
     if (user_word.replace(" ", "") != 4):
         return user_word 
     else:
@@ -27,8 +26,7 @@ def swear_word_fixer(user_word):
 
 
 if __name__ == "__main__":
-    print(swear_word_fixer("idea"))
-
+    print(swearword_fixer("idea"))
     """
     Sample tests:
     fixed = swearword_fixer("idea")
