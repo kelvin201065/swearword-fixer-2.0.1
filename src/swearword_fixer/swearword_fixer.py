@@ -10,7 +10,6 @@ TODO: READ the README for more specific details
 
 
 # Define function
-user_word = ""
 def swearword_fixer(user_word):
       if len(user_word.replace(" ", "")) == 4:
             user_word = user_word.replace("a", "@").replace("A", "@")
@@ -26,7 +25,7 @@ def swearword_fixer(user_word):
 
 
 if __name__ == "__main__":
-    print(swearword_fixer("word"))
+    print(swearword_fixer(input("Enter a four letter word to censor: ")))
     """
     Sample tests:
     fixed = swearword_fixer("idea")
