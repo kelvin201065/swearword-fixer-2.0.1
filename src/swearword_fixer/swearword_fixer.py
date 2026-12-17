@@ -17,7 +17,6 @@ def swearword_fixer(user_word):
             user_word = user_word.replace("i", "!").replace("I", "!")
             user_word = user_word.replace("o", "*").replace("O", "*")
             user_word = user_word.replace("u", "^").replace("U", "^")
-            user_word = user_word.strip() 
             return user_word.strip()
       elif len(user_word.replace(" ", "")) != 4:
             return user_word.strip()
